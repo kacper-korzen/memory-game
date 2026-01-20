@@ -1,9 +1,11 @@
 function App() {
   return (
-    <main className="min-h-screen bg-gray-100 p-4">
-      <h1 className="text-3xl font-bold text-center">Memory Card Game</h1>
-      {/* Tutaj trafią Twoje komponenty */}
-    </main>
+    <div className="min-h-screen bg-gray-100 flex flex-col items-center justify-start">
+      <h1 className="text-4xl font-bold text-blue-600">
+        Witaj w projekcie Vite + React + Tailwind!
+      </h1>
+      <div>hello żelo</div>
+    </div>
   );
 }
 
